@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malabar Public School P&amp;C</title>
+<meta name="description" content="Malabar Public School P&amp;C: events, volunteering, uniform shop, meetings and how funds are spent.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ocean: #0b3c5d;
+  --ocean-deep: #072a41;
+  --surf: #1f8ac0;
+  --foam: #e8f4fa;
+  --sand: #fdf6ec;
+  --coral: #f2653d;
+  --sun: #ffc247;
+  --seagrass: #2fa37c;
+  --ink: #16242e;
+  --muted: #5b7180;
+  --line: #dfe7ed;
+  --radius: 16px;
+  --shadow: 0 6px 24px rgba(11, 60, 93, 0.09);
+  --wrap: 1120px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Poppins, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 { line-height: 1.15; margin: 0 0 .5em; letter-spacing: -0.02em; }
+h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+h3 { font-size: 1.15rem; }
+p { margin: 0 0 1em; }
+a { color: var(--ocean); }
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+.section { padding: 56px 0; }
+.section--tint { background: var(--foam); }
+.section--sand { background: var(--sand); }
+
+
+/* header */
+.site-head {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(255,255,255,.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.site-head .wrap { display: flex; align-items: center; gap: 24px; min-height: 74px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ocean); }
+.brand-mark { width: 46px; height: 46px; flex: none; display: block; }
+.brand b { display: block; font-size: 1rem; letter-spacing: -.01em; }
+.brand span { display: block; font-size: .7rem; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
+nav.main { margin-left: auto; display: flex; gap: 2px; flex-wrap: wrap; align-items: center; }
+nav.main a {
+  text-decoration: none; color: var(--ink); font-size: .88rem; font-weight: 500;
+  padding: 8px 11px; border-radius: 9px;
+}
+nav.main a:hover { background: var(--foam); color: var(--ocean); }
+nav.main a.active { background: var(--ocean); color: #fff; }
+
+/* buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; justify-content: center;
+  padding: 12px 20px; border-radius: 999px; text-decoration: none; font-weight: 600;
+  font-size: .95rem; border: 2px solid transparent; cursor: pointer;
+}
+.btn--primary { background: var(--coral); color: #fff; }
+.btn--primary:hover { background: #d9512c; }
+.btn--dark { background: var(--ocean); color: #fff; }
+.btn--dark:hover { background: var(--ocean-deep); }
+.btn--ghost { border-color: var(--ocean); color: var(--ocean); background: transparent; }
+.btn--ghost:hover { background: var(--ocean); color: #fff; }
+.btn--sm { padding: 8px 14px; font-size: .85rem; }
+.btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* hero */
+.hero {
+  background: linear-gradient(150deg, var(--ocean) 0%, var(--ocean-deep) 55%, #041c2c 100%);
+  color: #fff; position: relative; overflow: hidden;
+}
+.hero::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 90px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'><path d='M0,60 C240,120 420,0 720,40 C1020,80 1200,120 1440,60 L1440,120 L0,120 Z' fill='white'/></svg>") no-repeat center/cover;
+}
+.hero .wrap { position: relative; z-index: 2; padding-top: 64px; padding-bottom: 130px; }
+.hero h1 { max-width: 16ch; }
+.hero p.lede { font-size: 1.15rem; max-width: 56ch; color: #cfe4f1; }
+.eyebrow {
+  text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 600;
+  color: var(--sun); margin-bottom: 14px;
+}
+.hero-stats { display: flex; gap: 34px; flex-wrap: wrap; margin-top: 34px; }
+.hero-stats div b { display: block; font-size: 1.7rem; color: #fff; }
+.hero-stats div span { font-size: .84rem; color: #a9c9dd; }
+
+/* 30 second bar */
+.thirty { margin-top: -78px; position: relative; z-index: 5; }
+.thirty-card { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 26px; border: 1px solid var(--line); }
+.thirty-card h2 { font-size: 1.25rem; margin-bottom: 4px; }
+.thirty-card .sub { color: var(--muted); font-size: .9rem; margin-bottom: 18px; }
+.thirty-list { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin: 0; padding: 0; list-style: none; }
+.thirty-list li {
+  background: var(--foam); border-radius: 12px; padding: 14px 16px; font-size: .93rem;
+  border-left: 4px solid var(--surf);
+}
+.thirty-list li b { display: block; }
+.thirty-list li a { font-weight: 600; }
+
+/* grids + cards */
+.grid { display: grid; gap: 20px; }
+.grid--3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid--2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.grid--4 { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card h3 { margin-bottom: .35em; }
+.card p { color: var(--muted); font-size: .94rem; }
+.card--link { text-decoration: none; color: inherit; display: block; transition: transform .15s ease; }
+.card--link:hover { transform: translateY(-3px); border-color: var(--surf); }
+.card .icon { font-size: 1.6rem; display: block; margin-bottom: 10px; }
+
+.tile-label { font-size: .74rem; text-transform: uppercase; letter-spacing: .12em; color: var(--surf); font-weight: 700; }
+
+/* section heading */
+.sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 26px; flex-wrap: wrap; }
+.sec-head p { color: var(--muted); margin: 0; max-width: 62ch; }
+
+/* events */
+.event-row {
+  display: grid; grid-template-columns: 92px 1fr auto; gap: 18px; align-items: center;
+  padding: 16px 0; border-bottom: 1px solid var(--line);
+}
+.event-date {
+  background: var(--ocean); color: #fff; border-radius: 12px; text-align: center; padding: 10px 6px;
+}
+.event-date b { display: block; font-size: 1.35rem; line-height: 1; }
+.event-date span { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; }
+.event-row h3 { margin: 0 0 3px; font-size: 1.05rem; }
+.event-row p { margin: 0; color: var(--muted); font-size: .88rem; }
+.event-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+
+.pill {
+  display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; padding: 4px 10px; border-radius: 999px;
+}
+.pill--open { background: #e2f6ee; color: #1b7a5c; }
+.pill--soon { background: #fff2d9; color: #a8710d; }
+.pill--urgent { background: #ffe5dd; color: #c2401c; }
+.pill--done { background: #eef1f4; color: var(--muted); }
+.pill--info { background: var(--foam); color: var(--ocean); }
+
+/* progress */
+.progress { background: var(--foam); border-radius: 999px; height: 20px; overflow: hidden; position: relative; }
+.progress > i { display: block; height: 100%; background: linear-gradient(90deg, var(--surf), var(--seagrass)); border-radius: 999px; }
+.progress--sm { height: 10px; }
+.money-big { font-size: clamp(2.2rem, 6vw, 3.2rem); font-weight: 700; color: var(--ocean); line-height: 1; }
+.money-sub { color: var(--muted); font-size: .9rem; }
+
+/* tables */
+table.data { width: 100%; border-collapse: collapse; font-size: .93rem; background: #fff; }
+table.data th, table.data td { text-align: left; padding: 13px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.data th { font-size: .74rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+table.data tr:last-child td { border-bottom: 0; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+td.num, th.num { text-align: right; white-space: nowrap; }
+
+/* quick links */
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.links a {
+  background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px;
+  text-decoration: none; color: var(--ink); font-weight: 600; font-size: .92rem; display: flex; gap: 10px; align-items: center;
+}
+.links a:hover { border-color: var(--surf); color: var(--ocean); }
+
+/* callouts */
+.callout { background: var(--ocean); color: #fff; border-radius: var(--radius); padding: 30px; }
+.callout h2 { color: #fff; }
+.callout p { color: #cfe4f1; }
+.note {
+  background: #fff8e6; border: 1px dashed var(--sun); border-radius: 12px; padding: 14px 16px;
+  font-size: .87rem; color: #6b5316;
+}
+
+/* footer */
+.site-foot { background: var(--ocean-deep); color: #b9d3e3; padding: 48px 0 28px; font-size: .9rem; }
+.site-foot h4 { color: #fff; font-size: .82rem; text-transform: uppercase; letter-spacing: .12em; }
+.site-foot a { color: #b9d3e3; text-decoration: none; display: block; padding: 3px 0; }
+.site-foot a:hover { color: #fff; }
+.foot-bottom { border-top: 1px solid rgba(255,255,255,.12); margin-top: 30px; padding-top: 18px; font-size: .8rem; color: #7ba3bd; }
+
+/* newsletter (email mock) */
+.mail-shell { background: #eef3f7; padding: 30px 12px 60px; }
+.mail {
+  max-width: 660px; margin: 0 auto; background: #fff; border-radius: 14px; overflow: hidden;
+  box-shadow: 0 10px 40px rgba(7,42,65,.14);
+}
+.mail-head { background: linear-gradient(140deg, var(--ocean), var(--surf)); color: #fff; padding: 30px 28px 34px; position: relative; }
+.mail-head h1 { font-size: 2.6rem; margin: 0; letter-spacing: -.03em; }
+.mail-head .tag { font-size: .82rem; letter-spacing: .16em; text-transform: uppercase; color: #ffe3b0; }
+.mail-body { padding: 26px 28px 8px; }
+.mail-body h2 { font-size: 1.3rem; margin-top: 0; }
+.mail-sec { border-top: 1px solid var(--line); padding: 24px 0; }
+.mail-sec:first-child { border-top: 0; }
+.mail-kicker { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--surf); font-weight: 700; margin-bottom: 6px; }
+.mail-foot { background: var(--ocean-deep); color: #a9c9dd; padding: 26px 28px; font-size: .8rem; text-align: center; }
+.mail-foot a { color: #fff; }
+
+/* masthead lockup (newsletter) */
+.masthead-logo { width: 100%; max-width: 320px; height: auto; display: block; }
+.mail-head { padding-top: 26px; }
+
+/* activities directory */
+.filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+.filters button {
+  font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer;
+  border: 1px solid var(--line); background: #fff; color: var(--muted);
+  padding: 8px 14px; border-radius: 999px;
+}
+.filters button[aria-pressed="true"] { background: var(--ocean); border-color: var(--ocean); color: #fff; }
+
+.activity {
+  display: grid; grid-template-columns: 54px 1fr auto; gap: 16px; align-items: center;
+  padding: 16px 0; border-bottom: 1px solid var(--line);
+}
+.activity:last-child { border-bottom: 0; }
+.activity .ico {
+  width: 54px; height: 54px; border-radius: 14px; background: var(--foam);
+  display: grid; place-items: center; font-size: 1.5rem;
+}
+.activity h3 { margin: 0 0 3px; font-size: 1.02rem; }
+.activity p { margin: 0; font-size: .87rem; color: var(--muted); }
+
+/* timeline (year 6) */
+.timeline { list-style: none; margin: 0; padding: 0 0 0 26px; border-left: 3px solid var(--foam); }
+.timeline li { position: relative; padding: 0 0 26px 18px; }
+.timeline li::before {
+  content: ""; position: absolute; left: -33px; top: 4px; width: 14px; height: 14px;
+  border-radius: 50%; background: var(--surf); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--foam);
+}
+.timeline li.is-done::before { background: var(--seagrass); }
+.timeline li b { display: block; }
+.timeline li span { font-size: .87rem; color: var(--muted); }
+
+/* shop */
+select {
+  font: inherit; font-size: .86rem; padding: 7px 10px; border-radius: 9px;
+  border: 1px solid var(--line); background: #fff; color: var(--ink);
+}
+.cart {
+  position: fixed; right: 18px; bottom: 18px; z-index: 60;
+  background: #fff; border: 1px solid var(--line); border-radius: 999px;
+  box-shadow: 0 8px 30px rgba(11,60,93,.22);
+  display: flex; align-items: center; gap: 16px; padding: 10px 10px 10px 22px;
+}
+.cart b { display: block; font-size: .9rem; line-height: 1.2; }
+.cart span { font-size: .82rem; color: var(--muted); }
+
+/* stat strip */
+.stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1px; background: var(--line); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
+.stat-strip > div { background: #fff; padding: 20px; }
+.stat-strip b { display: block; font-size: 1.7rem; color: var(--ocean); line-height: 1.1; }
+.stat-strip span { font-size: .82rem; color: var(--muted); }
+
+@media (max-width: 680px) {
+  .event-row { grid-template-columns: 70px 1fr; }
+  .event-actions { grid-column: 1 / -1; justify-content: flex-start; }
+  .hero .wrap { padding-bottom: 110px; }
+  .activity { grid-template-columns: 44px 1fr; }
+  .activity .ico { width: 44px; height: 44px; font-size: 1.2rem; }
+  .activity > a { grid-column: 1 / -1; }
+  nav.main { width: 100%; margin-left: 0; }
+}
+
+.page[hidden] { display: none; }
+
+[id]{scroll-margin-top:90px}
+.table-wrap{overflow-x:auto}
+
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f8ac0"/><stop offset="1" stop-color="#0b3c5d"/></linearGradient></defs>
+        <rect width="48" height="48" rx="13" fill="url(#bm)"/>
+        <path d="M5 20c4.5-6 8-6 12 0s7.5 6 12 0 7.5-6 12 0" fill="none" stroke="#ffc247" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M5 30c4.5-6 8-6 12 0s7.5 6 12 0 7.5-6 12 0" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+      </svg>
+      <span><b>Malabar Public School P&amp;C</b><span>The Wave</span></span>
+    </a>
+    <nav class="main">
+      <a href="#home">Home</a>
+      <a href="#events">What's On</a>
+      <a href="#involved">Get Involved</a>
+      <a href="#uniform">Uniform Shop</a>
+      <a href="#clubs">Clubs</a>
+      <a href="#money">Money &amp; Impact</a>
+      <a href="#meetings">Meetings</a>
+      <a href="#wave">The Wave</a>
+    </nav>
+  </div>
+</header>
+
+<main id="pages">
+
+<!-- ============ HOME ============ -->
+<div class="page" id="home">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Malabar Public School P&amp;C</p>
+    <h1>Our kids. Our school. Our community.</h1>
+    <p class="lede">The P&amp;C is every parent and carer at Malabar Public. We bring families together, raise money for the things school funding doesn't stretch to, and make sure parents have a real say in the school our children grow up in.</p>
+    <div class="btn-row" style="margin-top:22px">
+      <a class="btn btn--primary" href="https://shorturl.at/qxpqX" target="_blank" rel="noopener">Become a member</a>
+      <a class="btn btn--ghost" style="border-color:#fff;color:#fff" href="#events">What's on</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>$45,765</b><span>P&amp;C funds held (Oct 2026)</span></div>
+      <div><b>~$102,000</b><span>Grant applications pending</span></div>
+      <div><b>24</b><span>Financial members 2026&#8211;27</span></div>
+      <div><b>~80</b><span>Kindy families joining in 2027</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="thirty">
+  <div class="wrap">
+    <div class="thirty-card">
+      <h2>End of 2026 in 30 seconds</h2>
+      <p class="sub">Five things, one line each. If you read nothing else, read this.</p>
+      <ul class="thirty-list">
+        <li><b>&#127752; Malabar Mess colour run &#8212; Wed 16 Dec, 12&#8211;3pm</b><a href="#events-mess">Details &#8594;</a></li>
+        <li><b>&#128587; We need 10&#8211;15 parents to help on the course</b><a href="#involved-now">Put your hand up &#8594;</a></li>
+        <li><b>&#129534; We're now a registered charity &#8212; gifts of $2+ to our Building and Scholarship Funds are tax-deductible</b><a href="#money-give">How to give &#8594;</a></li>
+        <li><b>&#128176; 2027 school fees include an optional $25 P&amp;C contribution</b><a href="#money-25">What it pays for &#8594;</a></li>
+        <li><b>&#128197; 2027 meeting dates are set &#8212; the first is Tue 9 Feb</b><a href="#meetings">All dates &#8594;</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="mission">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:stretch">
+      <div class="card" style="background:var(--ocean);color:#fff;border-color:var(--ocean)">
+        <span class="tile-label" style="color:var(--sun)">Our vision</span>
+        <h2 style="color:#fff;margin-top:8px">A school where every child is known, included and given the chance to thrive, and a community of families who made that happen together.</h2>
+        <p style="color:#cfe4f1;margin-bottom:0">Malabar Public is a school where every student is known by name. The P&amp;C exists to protect that, and to make sure no child misses out on an opportunity because of what it costs.</p>
+      </div>
+      <div class="card">
+        <span class="tile-label">Our mission</span>
+        <h2 style="margin-top:8px">Bring families together, fund what our kids need, and give parents a genuine say.</h2>
+        <p style="margin-bottom:12px">We do that by:</p>
+        <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:.95rem">
+          <li>Running events that turn a school into a community</li>
+          <li>Raising money for things school funding doesn't stretch to</li>
+          <li>Chasing grants so we're not always asking families for more</li>
+          <li>Running the uniform shop and supporting the band program</li>
+          <li>Reporting openly on what we hold and spend</li>
+          <li>Carrying parent voice into decisions about the school</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>New to Malabar in 2027?</h2>
+        <p>Around 80 Kindy families start next year across four Kindy classes. Here's what you need to know about the P&amp;C.</p>
+      </div>
+    </div>
+    <div class="grid grid--4">
+      <div class="card"><span class="icon">&#128075;</span><h3>Come to the Welcome Disco</h3><p>Friday 26 February, run by Year 6 families. It's the easiest way to meet other parents in your first month.</p></div>
+      <div class="card"><span class="icon">&#129309;</span><h3>No event to run</h3><p>Kindy families aren't given an event of their own in 2027. Join in across the year, as much or as little as suits.</p></div>
+      <div class="card"><span class="icon">&#128483;&#65039;</span><h3>Come to a meeting</h3><p>Tuesday 9 February, 6.30pm, school library or online. You don't need to be a member, and you won't be handed a job.</p></div>
+      <div class="card"><span class="icon">&#128085;</span><h3>Uniforms are ready</h3><p>The shop has good stock of sizes 4 and 6 for the bigger Kindy intake. Open Monday and Wednesday mornings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>What's on</h2>
+        <p>The rest of this term, then the start of 2027.</p>
+      </div>
+      <a class="btn btn--dark btn--sm" href="#events">Full 2027 calendar</a>
+    </div>
+    <div class="card" style="padding:8px 22px">
+      <div class="event-row">
+        <div class="event-date"><b>16</b><span>Dec</span></div>
+        <div>
+          <h3>Malabar Mess colour run <span class="pill pill--urgent">Helpers needed</span></h3>
+          <p>Wednesday, 12&#8211;3pm &#183; Pioneers Park (upper AFL field) &#183; Colour run, inflatable obstacle course, Mr Whippy and a free sausage sizzle for students</p>
+        </div>
+        <div class="event-actions"><a class="btn btn--primary btn--sm" href="#involved-now">Volunteer</a></div>
+      </div>
+      <div class="event-row">
+        <div class="event-date"><b>09</b><span>Feb</span></div>
+        <div>
+          <h3>P&amp;C General Meeting <span class="pill pill--open">All welcome</span></h3>
+          <p>Tuesday, 6.30pm &#183; School library and online &#183; First meeting of 2027</p>
+        </div>
+        <div class="event-actions"><a class="btn btn--ghost btn--sm" href="#meetings">Meeting info</a></div>
+      </div>
+      <div class="event-row">
+        <div class="event-date"><b>26</b><span>Feb</span></div>
+        <div>
+          <h3>Welcome Disco <span class="pill pill--soon">Planning</span></h3>
+          <p>Friday &#183; Run by Year 6 families &#183; Welcomes new families and starts Year 6 fundraising</p>
+        </div>
+        <div class="event-actions"><a class="btn btn--ghost btn--sm" href="#events">2027 calendar</a></div>
+      </div>
+      <div class="event-row">
+        <div class="event-date"><b>T1</b><span>2027</span></div>
+        <div>
+          <h3>Malabar Grown <span class="pill pill--soon">Date TBC</span></h3>
+          <p>Parents' social night in Term 1 and a good chance to welcome new families. Date to be confirmed at the February meeting.</p>
+        </div>
+        <div class="event-actions"><a class="btn btn--ghost btn--sm" href="#events">2027 calendar</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:start">
+      <div class="card">
+        <span class="tile-label">2027 is a fundraising year</span>
+        <h2 style="margin-top:6px">We've just put $35,000 into classrooms</h2>
+        <p>The P&amp;C is donating $35,000 to the school's new laptops and iPads, which students use from day one of 2027. After that and the end-of-year events, we expect to hold about <b>$8,000&#8211;$9,000</b>.</p>
+        <p style="color:var(--muted);font-size:.94rem">So 2027 is about rebuilding. The exec will set the year's target early in Term 1 and we'll publish it here with progress after every meeting.</p>
+        <a class="btn btn--dark btn--sm" href="#money">Full financial picture</a>
+      </div>
+      <div>
+        <div class="card" style="margin-bottom:20px">
+          <span class="tile-label">Help needed now</span>
+          <h3 style="margin-top:6px">Malabar Mess, Wednesday 16 December</h3>
+          <p>Fit Kids Australia runs the course and has asked for <b>10&#8211;15 parent helpers</b> to throw colour, help kids through the obstacles and point them the right way. We also need hands on the BBQ.</p>
+          <a class="btn btn--primary btn--sm" href="#involved-now">I can help</a>
+        </div>
+        <div class="card">
+          <span class="tile-label">Your P&amp;C at work in 2026</span>
+          <h3 style="margin-top:6px">What your support bought</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:.94rem">
+            <li><b style="color:var(--ink)">$35,000</b> toward classroom laptops and iPads</li>
+            <li><b style="color:var(--ink)">$5,000</b> council grant won for solar lighting, matched by the school</li>
+            <li><b style="color:var(--ink)">Malabar Mess</b>, with the P&amp;C covering about $2,000 so it stays cheap for families</li>
+            <li><b style="color:var(--ink)">Band program</b>, with performances at the Father's Day breakfast and the performing arts assembly</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand" id="home-say">
+  <div class="wrap">
+    <div class="grid grid--3">
+      <div class="card">
+        <span class="icon">&#128161;</span>
+        <h3>Got an idea?</h3>
+        <p>Event ideas, fundraisers, school improvements, a sponsor lead. Send it through without coming to a meeting. It goes to the secretary and gets read.</p>
+        <a class="btn btn--dark btn--sm" href="mailto:secretary@malabarpc.org.au?subject=Idea%20for%20the%20P%26C">Email an idea</a>
+        <p style="font-size:.82rem;margin:10px 0 0">secretary@malabarpc.org.au</p>
+      </div>
+      <div class="card">
+        <span class="icon">&#127873;</span>
+        <h3>Know about a grant?</h3>
+        <p>About $102,000 of applications are waiting on a decision. If your workplace has a community fund, or you can help write an application, tell Bea.</p>
+        <a class="btn btn--dark btn--sm" href="mailto:grants@malabarpc.org.au?subject=Grant%20idea">Email our grants officer</a>
+        <p style="font-size:.82rem;margin:10px 0 0">grants@malabarpc.org.au</p>
+      </div>
+      <div class="card">
+        <span class="icon">&#128227;</span>
+        <h3>Raise something</h3>
+        <p>Anyone can ask for an item to go on a meeting agenda. Email the secretary a week before the meeting.</p>
+        <a class="btn btn--dark btn--sm" href="#meetings">How meetings work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <h2>Quick links</h2>
+    <p style="color:var(--muted);max-width:62ch">The P&amp;C doesn't need to own these systems. It just needs to make them easy to find.</p>
+    <div class="links" style="margin-top:20px">
+      <a href="https://malabar-p.schools.nsw.gov.au/" target="_blank" rel="noopener">&#127979; School website</a>
+      <a href="https://online.schoolbytes.education/" target="_blank" rel="noopener">&#128241; School Bytes</a>
+      <a href="https://shorturl.at/qxpqX" target="_blank" rel="noopener">&#129309; P&amp;C membership</a>
+      <a href="#uniform">&#128085; Uniform shop</a>
+      <a href="#clubs">&#127930; Band &amp; OSHC</a>
+      <a href="#events">&#128197; 2027 events</a>
+      <a href="#involved">&#128587; Volunteer</a>
+      <a href="#money">&#128176; Money &amp; grants</a>
+      <a href="#wave">&#127754; The Wave newsletter</a>
+      <a href="mailto:secretary@malabarpc.org.au">&#9993;&#65039; Contact the P&amp;C</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="home-join">
+  <div class="wrap">
+    <div class="callout">
+      <div class="grid grid--2" style="align-items:center">
+        <div>
+          <p class="eyebrow">Membership</p>
+          <h2>Join the P&amp;C</h2>
+          <p>Membership gives you a vote: you can move a motion, second one, and vote on how P&amp;C money is spent. You don't have to come to everything or run an event. Showing up once a term counts.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://shorturl.at/qxpqX" target="_blank" rel="noopener">Join or renew</a>
+            <a class="btn btn--ghost" style="border-color:#fff;color:#fff" href="#wave">Read The Wave</a>
+          </div>
+        </div>
+        <div class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff">
+          <h3 style="color:#fff">Next meeting</h3>
+          <p style="color:#cfe4f1">Tuesday 9 February 2027, 6.30pm &#183; School library, with an online option. All welcome. You don't need to be a member to come.</p>
+          <a class="btn btn--ghost btn--sm" style="border-color:#fff;color:#fff" href="#meetings">All 2027 dates</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ EVENTS ============ -->
+<div class="page" id="events" hidden>
+<section class="hero">
+  <div class="wrap" style="padding-bottom:110px">
+    <p class="eyebrow">What's on</p>
+    <h1>The whole of 2027, mapped early.</h1>
+    <p class="lede">New for 2027: each big event belongs to a year group, so the same handful of people aren't running everything and every family knows its turn months ahead.</p>
+  </div>
+</section>
+
+<section class="section" id="events-mess">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Before the holidays</h2>
+        <p>Last day of Term 4 is Thursday 17 December.</p>
+      </div>
+    </div>
+    <div class="card" style="padding:8px 22px">
+      <div class="event-row">
+        <div class="event-date"><b>16</b><span>Dec</span></div>
+        <div>
+          <h3>Malabar Mess colour run <span class="pill pill--urgent">10&#8211;15 helpers needed</span></h3>
+          <p>Wednesday 12&#8211;3pm &#183; Pioneers Park, upper AFL field, 1160 Anzac Parade, Malabar &#183; Fit Kids Australia runs the colour course, with a big inflatable obstacle course, Mr Whippy and a free sausage sizzle for every student. The whole school walks over together; some kids eat while others run, then they swap.</p>
+          <p style="font-size:.88rem">The school collects $15 per student and the P&amp;C covers the rest (about $2,000). Thanks to Matt B and Tamira O for organising.</p>
+        </div>
+        <div class="event-actions"><a class="btn btn--primary btn--sm" href="#involved-now">Volunteer</a></div>
+      </div>
+      <div class="event-row">
+        <div class="event-date"><b>Dec</b><span>2026</span></div>
+        <div>
+          <h3>Christmas trees <span class="pill pill--open">On sale now</span></h3>
+          <p>Our Christmas tree fundraiser is back, and last year's trees were great quality and good value. Ask the secretary to order, and please share with family and friends.</p>
+        </div>
+        <div class="event-actions"><a class="btn btn--ghost btn--sm" href="mailto:secretary@malabarpc.org.au?subject=Christmas%20tree%20order">Order a tree</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>The 2027 program</h2>
+        <p>Dates are from the P&amp;C's 2027 events plan. Where a date says TBC, it will be confirmed at a meeting and updated here.</p>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Event</th><th>Date</th><th>Run by</th><th>What it's for</th></tr></thead>
+        <tbody>
+          <tr><td><b>Welcome Disco</b></td><td>Fri 26 Feb</td><td>Year 6 families</td><td>Welcome new families, Year 6 fundraising</td></tr>
+          <tr><td><b>Malabar Grown</b></td><td>Term 1, TBC</td><td>Robyn Mc &amp; Yvette W</td><td>Parents' social, welcome new families</td></tr>
+          <tr><td><b>Election Day BBQ &amp; cake stall</b></td><td>March, TBC</td><td>Everyone</td><td>P&amp;C fundraising</td></tr>
+          <tr><td><b>Easter Raffle</b></td><td>Late March, TBC</td><td>Year 6 families</td><td>Year 6 fundraising, with the Easter hat parade</td></tr>
+          <tr><td><b>Mother's Day</b></td><td>Fri 7 May</td><td>Year 5 families</td><td>Community and fundraising. The band is already booked.</td></tr>
+          <tr><td><b>Father's Day</b></td><td>Fri 3 Sep</td><td>Year 1 families</td><td>Community and fundraising</td></tr>
+          <tr><td><b>Movie Night</b></td><td>Fri 17 Sep</td><td>Year 3 families</td><td>Community building</td></tr>
+          <tr><td><b>Halloween Disco</b></td><td>Fri 29 Oct</td><td>Year 2 families</td><td>P&amp;C fundraising</td></tr>
+          <tr><td><b>Malabar Mess</b></td><td>December</td><td>Year 4 families</td><td>The school's big end-of-year finish</td></tr>
+          <tr><td colspan="4"><b>Kindy families</b> join in across all events, with no single event to run in their first year.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 style="margin-top:30px">Also on through the year</h3>
+    <p style="color:var(--muted);max-width:70ch">Mother's Day flowers &#183; Fry-Day waffle mornings &#183; Maroubra Fun Run team &#183; World Teachers' Day &#183; end-of-year thank-you for teachers and staff &#183; Kindy orientation &#183; Christmas trees</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="callout">
+      <div class="grid grid--2" style="align-items:center">
+        <div>
+          <h2>Is your year group running an event?</h2>
+          <p>You won't be starting from scratch. Last year's organisers will share their notes, supplier contacts and budgets, and the exec will help you get going. Matt B has already looped some Year 4 parents into this year's Malabar Mess emails, so 2027's team can see how it was done.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:secretary@malabarpc.org.au?subject=Our%20year%20group%20event">Talk to the exec</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ GET INVOLVED ============ -->
+<div class="page" id="involved" hidden>
+<section class="hero">
+  <div class="wrap" style="padding-bottom:110px">
+    <p class="eyebrow">Get involved</p>
+    <h1>Small shifts. Plenty of notice.</h1>
+    <p class="lede">Most jobs take an hour or less. Can't do shifts? Lend a skill, a contact or $25. Every bit counts and nobody gets a guilt trip.</p>
+    <div class="btn-row" style="margin-top:22px">
+      <a class="btn btn--primary" href="#involved-now">Help needed now</a>
+      <a class="btn btn--ghost" style="border-color:#fff;color:#fff" href="#involved-skills">Offer a skill instead</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="involved-now">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Needed now: Malabar Mess</h2>
+        <p>Wednesday 16 December, 12&#8211;3pm, Pioneers Park &#183; 10&#8211;15 parent helpers</p>
+      </div>
+    </div>
+    <div class="grid grid--3">
+      <div class="card">
+        <span class="pill pill--urgent">Course helpers</span>
+        <h3 style="margin-top:10px">On the colour course</h3>
+        <p>Throw colour, help kids over the obstacles and show them which way to go. You will get messy.</p>
+      </div>
+      <div class="card">
+        <span class="pill pill--urgent">BBQ</span>
+        <h3 style="margin-top:10px">Sausage sizzle</h3>
+        <p>Cook and hand out the free sausage sizzle for students while their group waits for its turn.</p>
+      </div>
+      <div class="card">
+        <span class="pill pill--open">How to sign up</span>
+        <h3 style="margin-top:10px">Email the secretary</h3>
+        <p>Tell us which job and roughly when you can be there. Online sign-ups start in 2027.</p>
+        <a class="btn btn--primary btn--sm" href="mailto:secretary@malabarpc.org.au?subject=Malabar%20Mess%20helper">I'll help</a>
+        <p style="font-size:.82rem;margin:10px 0 0">secretary@malabarpc.org.au</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:start">
+      <div>
+        <h2>How 2027 works: one event per year group</h2>
+        <p style="color:var(--muted)">Each year group owns one big event (Year 6 has two), with plenty of notice. It spreads the load beyond the same small group of volunteers and means every family knows when its turn is.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Year group</th><th>Your event</th><th>When</th></tr></thead>
+          <tbody>
+            <tr><td>Kindy</td><td>Help across all events</td><td>All year</td></tr>
+            <tr><td>Year 1</td><td>Father's Day</td><td>Sep</td></tr>
+            <tr><td>Year 2</td><td>Halloween Disco</td><td>Oct</td></tr>
+            <tr><td>Year 3</td><td>Movie Night</td><td>Sep</td></tr>
+            <tr><td>Year 4</td><td>Malabar Mess</td><td>Dec</td></tr>
+            <tr><td>Year 5</td><td>Mother's Day</td><td>May</td></tr>
+            <tr><td>Year 6</td><td>Welcome Disco, Easter Raffle</td><td>Feb, Mar</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="involved-roles">
+  <div class="wrap">
+    <div class="callout">
+      <div class="grid grid--2" style="align-items:center">
+        <div>
+          <p class="eyebrow">Roles open for 2027</p>
+          <h2>Help run P&amp;C communications</h2>
+          <p>Shana Dawson is stepping down after a long stint as our communications officer. We'd like two people to share the role: one looking after The Wave newsletter, one looking after community engagement and the class WhatsApp groups. We also need someone to write simple WhatsApp guidelines before Term 1, and class parents for 2027.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:secretary@malabarpc.org.au?subject=Communications%20role">I'm interested</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="involved-skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Can't do shifts? Tell us what you've got.</h2>
+        <p>You might not be free on a Friday morning, but your workplace might donate printing, prizes or food at cost. We'd never know to ask.</p>
+      </div>
+      <a class="btn btn--primary" href="mailto:secretary@malabarpc.org.au?subject=Skills%20I%20can%20offer">Tell us</a>
+    </div>
+    <div class="grid grid--4">
+      <div class="card"><span class="icon">&#128170;</span><h3>Hands-on</h3><p>BBQ, set-up, pack-down, working bees, heavy lifting.</p></div>
+      <div class="card"><span class="icon">&#127912;</span><h3>Professional skills</h3><p>Design, photography, marketing, IT, events, finance, legal, grant writing.</p></div>
+      <div class="card"><span class="icon">&#128295;</span><h3>Trades</h3><p>Electrician, plumber, builder, carpenter, handy on a ladder.</p></div>
+      <div class="card"><span class="icon">&#127873;</span><h3>Prizes &amp; sponsors</h3><p>Raffle prizes, gift cards, products at cost, an intro to a local business.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:start">
+      <div>
+        <h2>Can't help this time? Genuinely fine.</h2>
+        <p style="color:var(--muted)">Many families are short on time, and some would rather give money than hours. That's why 2027 school fees include an optional $25 P&amp;C contribution, and why gifts to our Building and Scholarship Funds are now tax-deductible.</p>
+        <div class="btn-row">
+          <a class="btn btn--dark" href="#money-25">About the $25</a>
+          <a class="btn btn--ghost" href="#money-give">Tax-deductible giving</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="tile-label">Wave of thanks</span>
+        <h3 style="margin-top:6px">Term 4 legends</h3>
+        <p>Shana D for years of P&amp;C comms &#183; Matt B and Tamira O for Malabar Mess &#183; Erin L for the Halloween Disco &#183; Bea O for the grants work &#183; Kinga R for the Fun Run team (3rd of 6 schools in our first year) &#183; Yvette W, Kristen W and Cara B for waffle mornings &#183; Jean-Louis for the uniform shop &#183; Marcus D for the books and our charity registration.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ UNIFORM ============ -->
+<div class="page" id="uniform" hidden>
+<section class="hero">
+  <div class="wrap" style="padding-bottom:110px">
+    <p class="eyebrow">Uniform Shop</p>
+    <h1>Uniforms, run by parents, at fair prices.</h1>
+    <p class="lede">The P&amp;C uniform shop is run by volunteers. Any surplus goes back into the school.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid--3" style="align-items:start">
+      <div class="card">
+        <span class="tile-label">In person</span>
+        <h3 style="margin-top:6px">Shop hours</h3>
+        <p style="color:var(--ink)"><b>Monday 8.55&#8211;9.20am</b><br><b>Wednesday 8.55&#8211;9.20am</b><br>During school terms.</p>
+        <p style="font-size:.9rem">Bring your child for a try-on and we'll help with sizing. Pre-loved seconds are available too.</p>
+      </div>
+      <div class="card">
+        <span class="tile-label">Ready for 2027</span>
+        <h3 style="margin-top:6px">Stock for the bigger Kindy intake</h3>
+        <p>Shirts are ordered months ahead and we have good stock of sizes 4 and 6. Backpacks and jumpers can be ordered in as needed.</p>
+      </div>
+      <div class="card">
+        <span class="tile-label">Coming soon</span>
+        <h3 style="margin-top:6px">A girls' sports skort</h3>
+        <p>We're trialling a sports skort as an option alongside the unisex sports shorts. A student is testing it for comfort first.</p>
+      </div>
+    </div>
+    <div class="grid grid--2" style="margin-top:22px;align-items:start">
+      <div class="card">
+        <span class="icon">&#9851;&#65039;</span>
+        <h3>Outgrown something? Donate it.</h3>
+        <p>Clean, good-condition uniforms go on the seconds rack. Drop them at the shop or the school office. It keeps costs down for families and keeps decent clothes out of the bin.</p>
+      </div>
+      <div class="card">
+        <span class="icon">&#128153;</span>
+        <h3>Costs shouldn't be a barrier</h3>
+        <p>If uniform costs are hard right now, have a quiet word with the school office on (02) 9311 2012. It's handled discreetly, and no child at Malabar misses out because of cost.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="callout">
+      <div class="grid grid--2" style="align-items:center">
+        <div>
+          <h2>Could you spare 25 minutes?</h2>
+          <p>The shop runs on volunteers. One morning a term serving parents is the whole commitment, and you don't need to know anything about uniforms. Online ordering is something we'd like to add, and more volunteers make it possible.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:secretary@malabarpc.org.au?subject=Uniform%20shop%20volunteer">Help at the shop</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ CLUBS ============ -->
+<div class="page" id="clubs" hidden>
+<section class="hero">
+  <div class="wrap" style="padding-bottom:110px">
+    <p class="eyebrow">Clubs, band &amp; care</p>
+    <h1>What your kid can join, in one place.</h1>
+    <p class="lede">The programs the P&amp;C runs or supports, and the before- and after-school care on site.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="card" style="padding:8px 22px">
+      <div class="activity">
+        <div class="ico">&#127930;</div>
+        <div>
+          <h3>Band program <span class="pill pill--open">Recruiting for 2027</span></h3>
+          <p>Junior and Senior bands. We're aiming for a Junior Band of 15 in 2027 after the Years 2&#8211;3 enrolment expo. Recent performances include the Father's Day breakfast and the performing arts assembly, and the band is booked for the 2027 Mother's Day breakfast.</p>
+        </div>
+        <a class="btn btn--primary btn--sm" href="mailto:secretary@malabarpc.org.au?subject=Band%20enquiry">Enquire</a>
+      </div>
+      <div class="activity">
+        <div class="ico">&#127925;</div>
+        <div>
+          <h3>Recorder for Year 2</h3>
+          <p>Recorder is recommended for Year 2 in 2027, and the school already has 18 recorders. It's a good first step before band.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="mailto:secretary@malabarpc.org.au?subject=Recorder%20enquiry">Ask</a>
+      </div>
+      <div class="activity">
+        <div class="ico">&#127979;</div>
+        <div>
+          <h3>OSHC: Team Kids</h3>
+          <p>Before- and after-school care on site, Kindy to Year 6. It has had a strong start, with numbers rising. Book directly with Team Kids.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="https://malabar-p.schools.nsw.gov.au/" target="_blank" rel="noopener">School info</a>
+      </div>
+      <div class="activity">
+        <div class="ico">&#127917;</div>
+        <div>
+          <h3>Performing arts <span class="pill pill--info">Under discussion</span></h3>
+          <p>The school is looking for a staff member to coordinate performing arts in 2027. If no-one is found, the P&amp;C may help fund an external provider, such as dance. Interested parents will be invited to a planning meeting.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="mailto:secretary@malabarpc.org.au?subject=Performing%20arts">Register interest</a>
+      </div>
+      <div class="activity">
+        <div class="ico">&#127939;</div>
+        <div>
+          <h3>Maroubra Fun Run team</h3>
+          <p>In our first year, Malabar came 3rd of 6 primary schools, and a Malabar student won the Under 12s out of 234 runners. We'll enter a team again in October.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="#events">2027 dates</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="callout">
+      <div class="grid grid--2" style="align-items:center">
+        <div>
+          <h2>Want a club that isn't here?</h2>
+          <p>Coding, chess, languages, art, surf skills. If enough families want it, the P&amp;C can look for a provider, chase a grant or help fund it. Tell us; you don't have to come to a meeting.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:secretary@malabarpc.org.au?subject=Club%20suggestion">Suggest a club</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ MONEY ============ -->
+<div class="page" id="money" hidden>
+<section class="hero">
+  <div class="wrap" style="padding-bottom:110px">
+    <p class="eyebrow">Transparency</p>
+    <h1>What we have, and what it's for.</h1>
+    <p class="lede">The balance, what's committed, what we're chasing in grants and how each event went. Updated after every general meeting from the treasurer's report.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid--4">
+      <div class="card"><span class="tile-label">Bank balance</span><p class="money-big" style="margin:8px 0 0">$45,765</p><p class="money-sub">Oct 2026 &#183; about $44,000 a year earlier</p></div>
+      <div class="card"><span class="tile-label">Committed</span><p class="money-big" style="margin:8px 0 0">$35,000</p><p class="money-sub">Donation to classroom technology</p></div>
+      <div class="card"><span class="tile-label">Expected after</span><p class="money-big" style="margin:8px 0 0">$8&#8211;9k</p><p class="money-sub">Once end-of-year costs and Christmas trees are in</p></div>
+      <div class="card"><span class="tile-label">Grants pending</span><p class="money-big" style="margin:8px 0 0">~$102k</p><p class="money-sub">Applications awaiting a decision</p></div>
+    </div>
+    <p style="font-size:.82rem;color:var(--muted);margin-top:12px">Source: treasurer's and grants reports, P&amp;C meeting of 27 October 2026.</p>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:start">
+      <div>
+        <h2>Committed spending, end of 2026</h2>
+        <p style="color:var(--muted)">Each of these was raised and agreed at a general meeting.</p>
+        <div class="table-wrap" style="margin-top:16px">
+          <table class="data">
+            <thead><tr><th>What</th><th class="num">Amount</th></tr></thead>
+            <tbody>
+              <tr><td><b>Classroom technology</b><br><span style="color:var(--muted)">New laptops and iPads, in use from 2027. The school adds another $17,000&#8211;$20,000.</span></td><td class="num">$35,000</td></tr>
+              <tr><td><b>Malabar Mess</b><br><span style="color:var(--muted)">Colour run and inflatable, after the $15 per student the school collects</span></td><td class="num">$2,000&#8211;$4,000</td></tr>
+              <tr><td><b>Malabar Mess BBQ</b><br><span style="color:var(--muted)">Free sausage sizzle for students</span></td><td class="num">~$500</td></tr>
+              <tr><td><b>World Teachers' Day</b><br><span style="color:var(--muted)">Thank-you for staff</span></td><td class="num">~$500</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card" id="money-25">
+        <span class="tile-label">New for 2027</span>
+        <h2 style="margin-top:6px">An optional $25 on school fees</h2>
+        <p>At the October meeting, members voted unanimously to add a voluntary P&amp;C contribution to 2027 school fees. It's set at $25 per family by default, and you can change or remove it.</p>
+        <p style="color:var(--muted);font-size:.94rem">It's separate from the school's own $50 voluntary contribution. The school collects it with fees and passes it to the P&amp;C. It helps pay for things like the Mother's Day and Father's Day breakfasts, the Halloween Disco and Malabar Mess, bigger projects like classroom technology, and matching funds for grants. If you can't volunteer, it's a simple way to help.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>How recent events and services did</h2>
+        <p>We're building a full history so future organisers can plan against real numbers.</p>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Event or service</th><th>When</th><th class="num">Result</th></tr></thead>
+        <tbody>
+          <tr><td><b>Mother's Day stall</b></td><td>May 2026</td><td class="num">$2,100 profit</td></tr>
+          <tr><td><b>Mother's Day flowers</b></td><td>May 2026</td><td class="num">$308 profit</td></tr>
+          <tr><td><b>Uniform shop</b></td><td>Oct 2026, one month</td><td class="num">$1,524 profit on $2,126 sales</td></tr>
+          <tr><td><b>Halloween Disco, waffles, Christmas trees</b></td><td>Oct&#8211;Dec 2026</td><td class="num">To be reported</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand" id="money-grants">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Grants pipeline</h2>
+        <p>Grants fund big things without asking families for more. We list the ones we lose too.</p>
+      </div>
+      <a class="btn btn--primary btn--sm" href="mailto:grants@malabarpc.org.au?subject=Grant%20idea">I know about a grant</a>
+    </div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Grant</th><th class="num">Amount</th><th>For</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><b>Randwick City Council</b></td><td class="num">$5,000</td><td>"Light the Way Forward" solar lighting, matched by $5,000 from the school and $960 from the P&amp;C</td><td><span class="pill pill--open">Won</span></td></tr>
+          <tr><td><b>Stronger Communities Program</b></td><td class="num">$20,000</td><td>Yarning Circle</td><td><span class="pill pill--info">Pending</span></td></tr>
+          <tr><td><b>Orica Community Investment</b></td><td class="num">$15,000</td><td>IT equipment</td><td><span class="pill pill--info">Pending</span></td></tr>
+          <tr><td><b>Felton Grant</b></td><td class="num">$10,000</td><td>Park benches</td><td><span class="pill pill--info">Pending</span></td></tr>
+          <tr><td><b>Community Building Partnership</b></td><td class="num">&#8212;</td><td>Shade sail</td><td><span class="pill pill--info">Pending</span></td></tr>
+          <tr><td><b>Tucker Foundation</b></td><td class="num">&#8212;</td><td>Music</td><td><span class="pill pill--info">Pending</span></td></tr>
+          <tr><td><b>Sydney Water</b></td><td class="num">&#8212;</td><td>Outcome due January</td><td><span class="pill pill--info">Pending</span></td></tr>
+          <tr><td><b>Music for All</b></td><td class="num">$9,000</td><td>Band</td><td><span class="pill pill--done">Unsuccessful</span></td></tr>
+          <tr><td><b>Australia Post</b></td><td class="num">$10,000</td><td>IT</td><td><span class="pill pill--done">Unsuccessful</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:.82rem;color:var(--muted);margin-top:12px">Total pending is about $102,560. Thanks to Bea Owen, our grants officer.</p>
+  </div>
+</section>
+
+<section class="section" id="money-give">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:start">
+      <div class="card">
+        <span class="icon">&#129534;</span>
+        <span class="tile-label">Tax-deductible giving</span>
+        <h2 style="margin-top:6px">We're a registered charity</h2>
+        <p>The Malabar Parents and Citizens Association is registered with the ACNC. Gifts of $2 or more to our <b>Building Fund</b> or <b>Scholarship Fund</b> are tax-deductible, and we issue receipts.</p>
+        <p style="color:var(--muted);font-size:.94rem">Things where you get something back, like raffle tickets, event entry, sausage sizzles or auction items, aren't tax-deductible, even though they support the school.</p>
+        <a class="btn btn--dark btn--sm" href="mailto:treasurer@malabarpc.org.au?subject=Tax-deductible%20gift">Ask the treasurer</a>
+        <p style="font-size:.82rem;margin:10px 0 0">treasurer@malabarpc.org.au</p>
+      </div>
+      <div>
+        <h2>How decisions get made</h2>
+        <p style="color:var(--muted)">No P&amp;C money is spent without a motion at a general meeting. Anyone can attend, and members can move, second and vote.</p>
+        <ol style="color:var(--muted);padding-left:18px">
+          <li>The item goes on the agenda (email the secretary)</li>
+          <li>It's discussed at a general meeting, with all parents welcome</li>
+          <li>A motion is moved, seconded and voted on</li>
+          <li>It's recorded in the minutes and reported here</li>
+        </ol>
+        <a class="btn btn--dark btn--sm" href="#meetings">Meeting dates</a>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ MEETINGS ============ -->
+<div class="page" id="meetings" hidden>
+<section class="hero">
+  <div class="wrap" style="padding-bottom:110px">
+    <p class="eyebrow">Meetings</p>
+    <h1>Eight Tuesdays. Everyone welcome.</h1>
+    <p class="lede">General meetings run in Weeks 3 and 8 of every term at 6.30pm in the school library. You don't need to be a member to come, and you won't be handed a job.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:start">
+      <div>
+        <h2>2027 meeting dates</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Term</th><th>Week 3</th><th>Week 8</th></tr></thead>
+            <tbody>
+              <tr><td>Term 1</td><td>Tue 9 Feb</td><td>Tue 16 Mar</td></tr>
+              <tr><td>Term 2</td><td>Tue 11 May</td><td>Tue 15 Jun</td></tr>
+              <tr><td>Term 3</td><td>Tue 3 Aug</td><td>Tue 7 Sep</td></tr>
+              <tr><td>Term 4</td><td>Tue 26 Oct</td><td>Tue 30 Nov</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:.9rem;color:var(--muted);margin-top:12px">Week 3 meetings are in the library and online. Week 8 meetings are in person only. The agenda goes out about a week before, and minutes follow after.</p>
+      </div>
+      <div class="card">
+        <span class="tile-label">Your 2026&#8211;27 committee</span>
+        <h3 style="margin-top:6px">Who to talk to</h3>
+        <table class="data" style="font-size:.92rem">
+          <tbody>
+            <tr><td>Chair</td><td>Matt Buttsworth</td></tr>
+            <tr><td>Vice-President</td><td>Josh Levitt</td></tr>
+            <tr><td>Secretary</td><td>Yvette Walker</td></tr>
+            <tr><td>Treasurer</td><td>Marcus Dwyer</td></tr>
+            <tr><td>Grants</td><td>Bea Owen</td></tr>
+            <tr><td>Uniform shop</td><td>Jean-Louis Lam Yan Foon</td></tr>
+            <tr><td>Newsletter &amp; comms</td><td>Robyn McLallen</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:.9rem;margin-top:12px">General questions: <a href="mailto:secretary@malabarpc.org.au">secretary@malabarpc.org.au</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>From the last minutes</h2>
+        <p>Highlights from the general meeting of 27 October 2026. Members can ask the secretary for full minutes.</p>
+      </div>
+    </div>
+    <div class="grid grid--3">
+      <div class="card"><h3>~300 students in 2027</h3><p>Four Kindy classes of 18&#8211;20 and 13 classes in total. The Kindy buddy program grows to include Years 5 and 6, so every Kindy child gets a buddy for two years.</p></div>
+      <div class="card"><h3>$25 contribution agreed</h3><p>A unanimous show of hands for an optional $25 P&amp;C line on 2027 school fees, separate from the school's own contribution.</p></div>
+      <div class="card"><h3>One newsletter, one website</h3><p>Families said news is spread across too many WhatsApp groups. The P&amp;C newsletter and this website become the single place to look, with WhatsApp kept for quick reminders.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="callout">
+      <div class="grid grid--2" style="align-items:center">
+        <div>
+          <h2>Want a vote?</h2>
+          <p>Join or renew your membership before the meeting so you can vote. Want something discussed? Email the secretary a week ahead.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://shorturl.at/qxpqX" target="_blank" rel="noopener">Join or renew</a>
+          <a class="btn btn--ghost" style="border-color:#fff;color:#fff" href="mailto:secretary@malabarpc.org.au?subject=Agenda%20item">Add an agenda item</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ THE WAVE ============ -->
+<div class="page" id="wave" hidden>
+<div class="mail-shell">
+  <p style="text-align:center;font-size:.8rem;color:var(--muted);margin-bottom:14px">The Wave &#183; the Malabar P&amp;C newsletter</p>
+  <div class="mail">
+    <div class="mail-head">
+      <p class="tag">End of Term 4 &#183; December 2026</p>
+      <svg class="masthead-logo" viewBox="0 0 300 88" role="img" aria-label="The Wave">
+        <text x="0" y="50" font-family="Poppins, Helvetica, Arial" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#ffffff">THE WAVE</text>
+        <path d="M3 70c12-15 21-15 33 0s21 15 33 0 21-15 33 0 21 15 33 0 21-15 33 0 21 15 33 0 21-15 33 0" fill="none" stroke="#ffc247" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+      <p style="margin:6px 0 0;color:#e4f1fa;font-size:.95rem">Know what's happening. Join in. See the impact.</p>
+    </div>
+    <div class="mail-body">
+      <div class="mail-sec">
+        <p class="mail-kicker">30 seconds, then get on with your day</p>
+        <ul class="thirty-list">
+          <li>&#127752; <b>Malabar Mess is Wed 16 Dec, 12&#8211;3pm</b> at Pioneers Park</li>
+          <li>&#128587; <b>We need 10&#8211;15 parents</b> on the colour course</li>
+          <li>&#129534; <b>We're a registered charity</b>, and some gifts are now tax-deductible</li>
+          <li>&#128176; <b>An optional $25 P&amp;C line</b> is on 2027 school fees</li>
+          <li>&#128197; <b>First meeting of 2027:</b> Tue 9 Feb, 6.30pm</li>
+        </ul>
+      </div>
+      <div class="mail-sec">
+        <p class="mail-kicker">What's making waves</p>
+        <h2>Malabar Mess, Wednesday 16 December</h2>
+        <p style="color:var(--muted)">The school's big finish for the year. The whole school walks over to the upper AFL field at Pioneers Park from 12pm for a colour run with an inflatable obstacle course, Mr Whippy and a free sausage sizzle for every student. Fit Kids Australia runs the course, and it needs 10&#8211;15 of us to throw colour and keep kids moving. Bring clothes you don't love.</p>
+        <div class="btn-row"><a class="btn btn--primary btn--sm" href="#involved-now">I can help</a></div>
+      </div>
+      <div class="mail-sec">
+        <p class="mail-kicker">2027</p>
+        <h2>One event per year group</h2>
+        <p style="color:var(--muted);font-size:.93rem">From next year, each big event belongs to a year group: Year 6 runs the Welcome Disco (Fri 26 Feb) and Easter Raffle, Year 5 Mother's Day, Year 1 Father's Day, Year 3 Movie Night, Year 2 the Halloween Disco and Year 4 Malabar Mess. Kindy families help across the year with no event of their own. It spreads the load and means you know your turn months ahead.</p>
+        <a class="btn btn--dark btn--sm" href="#events">Full 2027 calendar</a>
+      </div>
+      <div class="mail-sec">
+        <p class="mail-kicker">Money</p>
+        <h2>$35,000 into classrooms, and a fundraising year ahead</h2>
+        <p style="color:var(--muted);font-size:.93rem">The P&amp;C is putting $35,000 toward new laptops and iPads, which students use from the start of 2027. That leaves us with about $8,000&#8211;$9,000, so 2027 is a rebuilding year. Two new ways to help: an optional <b>$25 P&amp;C contribution</b> on 2027 school fees, separate from the school's own $50, and <b>tax-deductible gifts</b> of $2 or more to our Building and Scholarship Funds now that we're registered with the ACNC.</p>
+        <a class="btn btn--dark btn--sm" href="#money">See the numbers</a>
+      </div>
+      <div class="mail-sec">
+        <p class="mail-kicker">Grants</p>
+        <h2>One win, about $102,000 pending</h2>
+        <p style="color:var(--muted);font-size:.93rem">Randwick City Council granted $5,000 for solar lighting, matched by the school. Still waiting on: a Yarning Circle ($20,000), IT equipment ($15,000), park benches ($10,000), a shade sail, music funding and a Sydney Water grant due in January. Music for All and Australia Post said no this time.</p>
+        <p style="background:var(--foam);border-radius:12px;padding:12px;font-size:.9rem"><b>Know about a grant?</b> Does your workplace have a community fund? Email grants@malabarpc.org.au.</p>
+      </div>
+      <div class="mail-sec">
+        <p class="mail-kicker">P&amp;C news</p>
+        <h2>Comms roles open, and thank you Shana</h2>
+        <p style="color:var(--muted);font-size:.93rem">Shana Dawson is stepping down after a long time running P&amp;C communications. Thank you, Shana. We'd like two people to share the role in 2027, one on this newsletter and one on community engagement, plus a volunteer to write WhatsApp guidelines before Term 1. Josh Levitt has joined the exec as Vice-President, replacing Aaron Michie, who stepped down due to overseas work.</p>
+        <a class="btn btn--primary btn--sm" href="#involved-roles">About the roles</a>
+      </div>
+      <div class="mail-sec">
+        <p class="mail-kicker">Services</p>
+        <h2>Uniform shop ready for Kindy</h2>
+        <p style="color:var(--muted);font-size:.93rem">Good stock of sizes 4 and 6 is ready for the bigger Kindy intake. The shop is open Monday and Wednesday, 8.55&#8211;9.20am. We're also trialling a girls' sports skort alongside the unisex shorts.</p>
+      </div>
+      <div class="mail-sec">
+        <p class="mail-kicker">Wave of thanks</p>
+        <h2>Term 4 legends &#128155;</h2>
+        <p style="color:var(--muted);font-size:.93rem">Matt B and Tamira O for Malabar Mess &#183; Erin L for the Halloween Disco &#183; Bea O for the grants &#183; Kinga R and the Fun Run team, who came 3rd of 6 schools, with a Malabar student winning the Under 12s &#183; Yvette W, Kristen W and Cara B for waffles &#183; Marcus D for the books and the charity registration.</p>
+      </div>
+    </div>
+    <div class="mail-foot">
+      <p><b style="color:#fff">Malabar Public School P&amp;C Association</b><br>212 Franklin Street, Malabar NSW 2036</p>
+      <p>Got this from a friend? Find The Wave on the P&amp;C website, or email secretary@malabarpc.org.au to get it directly.</p>
+    </div>
+  </div>
+  <p style="text-align:center;font-size:.8rem;color:var(--muted);margin-top:20px">Next edition: Term 1, 2027</p>
+</div>
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="grid grid--4">
+      <div>
+        <h4>Malabar Public School P&amp;C</h4>
+        <p>212 Franklin Street, Malabar NSW 2036<br>ABN 78 450 361 482<br>Registered charity (ACNC)</p>
+      </div>
+      <div>
+        <h4>Get involved</h4>
+        <a href="https://shorturl.at/qxpqX" target="_blank" rel="noopener">Become a member</a>
+        <a href="#involved">Volunteer</a>
+        <a href="#involved-skills">Offer a skill</a>
+        <a href="#meetings">Meetings</a>
+      </div>
+      <div>
+        <h4>Money</h4>
+        <a href="#money">Where the money goes</a>
+        <a href="#money-grants">Grants pipeline</a>
+        <a href="#money-give">Tax-deductible giving</a>
+        <a href="#money-25">The $25 contribution</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:secretary@malabarpc.org.au">secretary@malabarpc.org.au</a>
+        <a href="mailto:treasurer@malabarpc.org.au">treasurer@malabarpc.org.au</a>
+        <a href="mailto:grants@malabarpc.org.au">grants@malabarpc.org.au</a>
+        <a href="#wave">The Wave newsletter</a>
+      </div>
+    </div>
+    <div class="foot-bottom">Malabar P&amp;C &#183; Know what's happening. Join in. See the impact. &#183; Updated 6 December 2026</div>
+  </div>
+</footer>
+
+<script>
+{
+  const pages = Array.from(document.querySelectorAll('.page'));
+  const navLinks = Array.from(document.querySelectorAll('nav.main a'));
+  function route() {
+    const id = (location.hash || '#home').slice(1);
+    let target = document.getElementById(id);
+    let page = target ? (target.classList.contains('page') ? target : target.closest('.page')) : null;
+    if (!page) { page = document.getElementById('home'); target = null; }
+    pages.forEach(p => { p.hidden = p !== page; });
+    navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + page.id));
+    if (target && target !== page) {
+      requestAnimationFrame(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+  window.addEventListener('hashchange', route);
+  route();
+}
+</script>
+
+</body>
+</html>
