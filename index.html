@@ -115,6 +115,8 @@ nav.main a.active { background: var(--ocean); color: #fff; }
 }
 .thirty-list li b { display: block; }
 .thirty-list li a { font-weight: 600; }
+.mail .thirty-list { grid-template-columns: 1fr; }
+.mail .thirty-list li b { display: inline; }
 
 /* grids + cards */
 .grid { display: grid; gap: 20px; }
@@ -207,7 +209,7 @@ td.num, th.num { text-align: right; white-space: nowrap; }
   max-width: 660px; margin: 0 auto; background: #fff; border-radius: 14px; overflow: hidden;
   box-shadow: 0 10px 40px rgba(7,42,65,.14);
 }
-.mail-head { background: linear-gradient(140deg, var(--ocean), var(--surf)); color: #fff; padding: 30px 28px 34px; position: relative; }
+.mail-head { background: linear-gradient(140deg, var(--ocean), var(--ocean-deep)); color: #fff; padding: 30px 28px 34px; position: relative; }
 .mail-head h1 { font-size: 2.6rem; margin: 0; letter-spacing: -.03em; }
 .mail-head .tag { font-size: .82rem; letter-spacing: .16em; text-transform: uppercase; color: #ffe3b0; }
 .mail-body { padding: 26px 28px 8px; }
